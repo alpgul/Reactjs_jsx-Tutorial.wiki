@@ -9,6 +9,9 @@
 * <a href="https://jsfiddle.net/kb7yngxq/" target="_blank">Tutorial 8</a>
 * <a href="https://jsfiddle.net/2Lsf1s49/" target="_blank">Tutorial 9</a>(State and Props)
 * <a href="https://jsfiddle.net/vq09hp6a/" target="_blank">Tutorial 10</a>(Validating Props)
+* <a href="https://jsfiddle.net/vv3bLw7o/" target="_blank">Tutorial 11</a>(Set State)
+* <a href="https://jsfiddle.net/w64q8eou/" target="_blank">Tutorial 12</a>(Force Update)
+
 
 
 [re]:http://facebook.github.io/react-native/docs/getting-started.html
